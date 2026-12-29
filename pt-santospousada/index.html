@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chaves Santos Pousada, Porto</title>
+<meta name="description" content="Cópias de chaves na hora, comandos de garagem, fechaduras e portas de segurança. Atendimento de quem conhece o ofício, em Bonfim, Porto. Nota 4,7 no Google.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* Tokens. Grade de 8 px; quatro tamanhos de fonte. */
+:root{
+ --f1:72px;--f2:28px;--f3:16px;--f4:13px;
+ --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:40px;--s6:48px;--s8:64px;--s10:80px;--s12:96px;
+ --placa:#f2c230;   /* amarelo de placa de chaveiro */
+ --latao:#6f5300;   /* latão escuro, texto de destaque sobre prata */
+ --azul:#1e4c8f;    /* azul de uniforme */
+ --preto:#000;
+ --grafite:#23272d; /* texto */
+ --cinza:#4b535d;   /* texto secundário */
+ --prata:#e3e6ea;
+ --nevoa:#f4f5f7;
+ --linha:rgba(35,39,45,.16);
+ --r:4px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Archivo,system-ui,sans-serif;font-size:var(--f3);line-height:1.5;color:var(--grafite);background:var(--nevoa);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--azul);outline-offset:3px;border-radius:var(--r)}
+.wrap{max-width:1152px;margin:0 auto;padding:0 var(--s3)}
+h1,h2,.big{font-stretch:118%;font-weight:800;letter-spacing:-.02em}
+h1{font-size:var(--f1);line-height:1}
+h2{font-size:var(--f2);line-height:1.15}
+.big{font-size:var(--f1);line-height:1}
+.small{font-size:var(--f4)}
+.demo{font-size:var(--f4);text-align:center;padding:var(--s1) var(--s2);background:var(--prata);color:var(--cinza)}
+
+/* Cabeçalho de vidro */
+header{position:sticky;top:0;z-index:20;background:rgba(244,245,247,.8);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:var(--s8);gap:var(--s2)}
+.brand{font-weight:800;font-stretch:118%}
+.hcall{display:flex;align-items:center;gap:var(--s2);font-weight:700}
+.hcall .btn{height:var(--s5)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;height:var(--s6);padding:0 var(--s3);border-radius:var(--r);font-weight:700}
+.b1{background:var(--placa);color:var(--preto)}
+.b1:hover{background:#ffd24a}
+.b2{border:2px solid var(--azul);color:var(--azul)}
+.b2:hover{background:var(--azul);color:#fff}
+
+/* Topo: promessa à esquerda, foto à direita */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;height:min(calc(100vh - 96px),760px);min-height:600px}
+.hero .txt{display:flex;flex-direction:column;justify-content:space-between;gap:var(--s4);padding:var(--s4) var(--s8) var(--s4) max(var(--s3),calc((100vw - 1152px)/2 + var(--s3)))}
+.status{display:flex;align-items:center;gap:var(--s1);font-weight:700;font-size:var(--f4)}
+.status i{width:8px;height:8px;border-radius:50%;background:#1f8a4c;display:block}
+.fatos{display:grid;grid-template-columns:repeat(3,auto);gap:var(--s4);justify-content:start;border-top:1px solid var(--linha);padding-top:var(--s3)}
+.fatos b{display:block;font-size:var(--f2);font-stretch:118%;font-weight:800;line-height:1.15}
+.fatos span{font-size:var(--f4);color:var(--cinza)}
+.hero p{margin:var(--s3) 0 var(--s4);color:var(--cinza);max-width:480px}
+.ctas{display:flex;gap:var(--s2);flex-wrap:wrap}
+.hero .foto{position:relative;overflow:hidden;background:var(--prata)}
+.hero .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 45%}
+.tag{position:absolute;left:var(--s3);bottom:var(--s3);padding:var(--s2) var(--s3);background:rgba(255,255,255,.72);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);border:1px solid rgba(255,255,255,.8);border-radius:var(--r);color:var(--preto)}
+.tag b{font-size:var(--f2);font-stretch:118%;font-weight:800;margin-right:var(--s1)}
+.hero .meio>*{animation:sobe .7s cubic-bezier(.2,.7,.2,1) both}
+.hero .meio>*:nth-child(2){animation-delay:.08s}.hero .meio>*:nth-child(3){animation-delay:.16s}
+@keyframes sobe{from{opacity:0;transform:translateY(16px)}}
+@media (prefers-reduced-motion:reduce){.hero .meio>*{animation:none}html{scroll-behavior:auto}}
+
+/* Faixa amarela com o recorte de uma chave na borda */
+.placa{position:relative;background:var(--placa);color:var(--preto);padding:var(--s10) 0 var(--s8)}
+.placa svg.dentes{position:absolute;left:0;right:0;top:-23px;width:100%;height:24px;display:block}
+.placa .wrap{display:grid;grid-template-columns:auto 1fr 1fr;gap:var(--s8);align-items:start}
+.nota .big{font-size:var(--f1)}
+.nota p{font-weight:700}
+.destaque h2{font-weight:700;font-stretch:100%;letter-spacing:0}
+.quem{margin-top:var(--s2);font-size:var(--f4);font-weight:700}
+.outras>div{padding:var(--s2) 0;border-top:1px solid rgba(0,0,0,.22)}
+.outras>div:last-child{border-bottom:1px solid rgba(0,0,0,.22)}
+.outras .quem{margin-top:var(--s1)}
+
+section{padding:var(--s12) 0}
+/* Orçamento: seção preta, a parte interativa da página */
+.orc{background:var(--preto);color:#f1f3f5}
+.orc-in{display:grid;grid-template-columns:1fr 1.3fr;gap:var(--s8);align-items:start}
+.orc p{color:#b4bcc6;margin-top:var(--s2);max-width:400px}
+.orc .prefere{margin-top:var(--s6);color:#f1f3f5;font-weight:700}
+.prefere a{display:block;font-size:var(--f2);font-stretch:118%;font-weight:800;color:var(--placa);margin-top:var(--s1)}
+.orc-form{display:grid;gap:var(--s3)}
+fieldset{border:0}
+legend,.campo>span{font-weight:700;margin-bottom:var(--s2);display:block}
+.chips{display:flex;flex-wrap:wrap;gap:var(--s1)}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-flex;align-items:center;min-height:var(--s5);padding:var(--s1) var(--s2);border:1px solid #4b535d;border-radius:var(--r);cursor:pointer;color:#e3e6ea}
+.chips span:hover{border-color:#b4bcc6}
+.chips input:checked+span{background:var(--placa);border-color:var(--placa);color:var(--preto);font-weight:700}
+.chips input:focus-visible+span{outline:3px solid #7fa8e6;outline-offset:2px}
+.campo select{width:100%;height:var(--s6);padding:0 var(--s2);background:#1a1d21;color:#f1f3f5;border:1px solid #4b535d;border-radius:var(--r);font:inherit}
+.orc .btn{justify-self:start;border:0;cursor:pointer;font:inherit;font-weight:700}
+
+/* Três passos */
+.passos h2{margin-bottom:var(--s6);max-width:640px}
+.passos ol{list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4)}
+.passos li{counter-increment:p;position:relative;padding-top:var(--s10)}
+.passos li::before{content:counter(p);position:absolute;top:0;left:0;font-size:var(--f1);line-height:1;font-weight:800;font-stretch:118%;color:var(--placa);-webkit-text-stroke:2px var(--preto)}
+.passos b{display:block;font-size:var(--f2);font-stretch:118%;font-weight:800;line-height:1.15;margin:var(--s2) 0 var(--s1)}
+.passos p{color:var(--cinza)}
+
+.cinza{background:var(--prata)}
+
+/* As três dúvidas de quem está trancado */
+.duvidas h2{max-width:640px;margin-bottom:var(--s6)}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4)}
+.tres div{border-top:3px solid var(--azul);padding-top:var(--s3)}
+.tres b{display:block;font-size:var(--f2);font-stretch:118%;font-weight:800;line-height:1.15;margin-bottom:var(--s1)}
+.tres p{color:var(--cinza)}
+
+/* Serviços */
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8);align-items:start}
+.svc .big{margin-bottom:var(--s3)}
+.svc p{color:var(--cinza);max-width:440px;margin-bottom:var(--s4)}
+.lista h2{margin-bottom:var(--s2)}
+.lista div{display:flex;justify-content:space-between;gap:var(--s2);padding:var(--s2) 0;border-bottom:1px solid var(--linha)}
+.lista div:first-of-type{border-top:1px solid var(--linha)}
+.lista b{font-weight:700}.lista span{color:var(--cinza);text-align:right}
+
+
+/* Serviços: destaque em texto + vitrine de fotos assimétrica */
+.svc-top{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8);align-items:end;margin-bottom:var(--s8)}
+.svc-top p{color:var(--cinza);margin-bottom:var(--s3);max-width:480px}
+.svc-h{margin-bottom:var(--s3)}
+.vitrine{display:grid;grid-template-columns:1fr 1fr .9fr;grid-template-rows:320px 280px;gap:var(--s2)}
+.vitrine figure{position:relative;overflow:hidden;border-radius:var(--r);background:var(--prata)}
+.vitrine img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.vitrine figure:hover img{transform:scale(1.03)}
+.v-carro{grid-column:1/3}.v-digital{grid-column:3;grid-row:1/3}
+.vitrine figcaption{position:absolute;left:var(--s2);bottom:var(--s2);right:var(--s2);max-width:max-content;padding:var(--s1) var(--s2);background:rgba(255,255,255,.78);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);border:1px solid rgba(255,255,255,.85);border-radius:var(--r);color:var(--preto)}
+.vitrine b{display:block}.vitrine span{font-size:var(--f4);color:var(--grafite)}
+.v-digital img{object-position:70% 50%}
+@media (prefers-reduced-motion:reduce){.vitrine img{transition:none}}
+
+/* Área */
+.area{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8);align-items:center}
+.area p{color:var(--cinza);margin-top:var(--s3)}
+.map{aspect-ratio:4/3;border:1px solid var(--linha);border-radius:var(--r);overflow:hidden;background:var(--prata)}
+.map iframe{width:100%;height:100%;border:0}
+
+/* Perguntas */
+.faq{display:grid;grid-template-columns:1fr 2fr;gap:var(--s8);align-items:start}
+.faq-lado{position:sticky;top:var(--s12)}
+.faq-lado p{color:var(--cinza);margin:var(--s2) 0 var(--s3)}
+details{border-bottom:1px solid var(--linha);padding:var(--s3) 0}
+details:first-of-type{border-top:1px solid var(--linha)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:var(--s2)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--azul);font-weight:800}
+details[open] summary::after{content:"−"}
+details p{color:var(--cinza);margin-top:var(--s2);max-width:640px}
+
+/* Chamada final sobre a foto */
+.final{position:relative;min-height:640px;display:flex;align-items:center;overflow:hidden;isolation:isolate;padding:var(--s8) 0}
+.final>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 40%;z-index:-1}
+.vidro{max-width:720px;padding:var(--s6);background:rgba(255,255,255,.74);backdrop-filter:blur(20px) saturate(1.2);-webkit-backdrop-filter:blur(20px) saturate(1.2);border:1px solid rgba(255,255,255,.8);border-radius:var(--r);color:var(--preto)}
+.vidro .big{white-space:nowrap;display:block;margin:var(--s2) 0 var(--s4)}
+
+footer{padding:var(--s4) 0 var(--s4);font-size:var(--f4);color:var(--cinza);background:var(--nevoa)}
+footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:wrap}
+
+/* Barra fixa no celular */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;grid-template-columns:1fr 1fr;gap:var(--s1);padding:var(--s1);background:rgba(244,245,247,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--linha)}
+.bar .btn{width:100%}
+
+@media(max-width:900px){
+ .svc-top{grid-template-columns:1fr;gap:var(--s3);margin-bottom:var(--s6)}
+ .vitrine{grid-template-columns:1fr 1fr;grid-template-rows:200px 240px 200px}
+ .v-carro{grid-column:1/-1}.v-digital{grid-column:2;grid-row:2/4}
+ .orc-in,.passos ol{grid-template-columns:1fr;gap:var(--s4)}
+ .faq-lado{position:static}
+ :root{--f1:48px}
+ body{padding-bottom:var(--s8)}
+ .bar{display:grid}
+ .hcall .btn{display:none}
+ .hero{grid-template-columns:1fr;height:auto;min-height:0}
+ .hcall>a:first-child{display:none}
+ .tag{left:var(--s2);bottom:var(--s2);padding:var(--s1) var(--s2)}
+ .hero .foto{order:-1;height:40svh}
+ .hero .txt{padding:var(--s3) var(--s3) var(--s6)}
+ .fatos{grid-template-columns:1fr 1fr;gap:var(--s3)}
+ .fatos div:last-child{grid-column:1/-1}
+ .placa .wrap,.tres,.svc,.area,.faq{grid-template-columns:1fr;gap:var(--s4)}
+ section{padding:var(--s8) 0}
+ .placa{padding:var(--s8) 0 var(--s6)}
+ .vidro{padding:var(--s3)}
+ .vidro .big{white-space:normal}
+ .final{min-height:520px}
+}
+</style>
+<style>.svc-top .big{font-size:var(--f1)} .hero .txt>.meio>p{max-width:520px}</style>
+</head>
+<body>
+<div class="demo">Proposta de novo site para Chaves Santos Pousada. Avaliações do perfil público no Google.</div>
+<header><div class="wrap">
+ <a class="brand" href="#">Chaves Santos Pousada</a>
+ <div class="hcall"><a href="tel:+351968539733">+351 968 539 733</a><a class="btn b1" href="tel:+351968539733">Ligar</a></div>
+</div></header>
+<main>
+<div class="hero">
+ <div class="txt">
+  <div class="status"><i></i>Porto, Rua de Santos Pousada 531</div>
+  <div class="meio">
+   <h1>Chaves, fechaduras e comandos no Porto.</h1>
+   <p>Cópias de chaves na hora, comandos de garagem, fechaduras e portas de segurança. Atendimento de quem conhece o ofício, em Bonfim, Porto.</p>
+   <div class="ctas"><a class="btn b1" href="tel:+351968539733">Ligar agora</a><a class="btn b2" href="https://www.google.com/maps/search/?api=1&query=Chaves%20Santos%20Pousada%20Rua%20de%20Santos%20Pousada%20531%2C%204000-487%20Porto">Como chegar</a></div>
+  </div>
+  <div class="fatos"><div><b>4,7</b><span>no Google, 106 avaliações</span></div><div><b>Na hora</b><span>cópias de chaves</span></div><div><b>Orçamento</b><span>sem compromisso</span></div></div>
+ </div>
+ <div class="foto"><img src="porta.jpg" alt="Chave numa fechadura de porta" style="object-position:40% 45%"></div>
+</div>
+<section class="placa" aria-label="Avaliações no Google">
+ <svg class="dentes" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true"><path fill="#f2c230" d="M0 24V14h120l12-12h28l10 10h40l14-14h22l12 12h80l10-8h30l16 14h70l12-12h26l14 10h120l12-12h20l10 10h60l14-12h28l12 12h90l10-10h34l14 12h100l12-10h22l12 8H1200V24z"/></svg>
+ <div class="wrap">
+  <div class="nota"><div class="big">4,7</div><p>de 5 no Google</p><p class="small">106 avaliações</p></div>
+  <div class="destaque"><h2>“Precisei de um comando de garagem universal e consegui um modelo que funcionou perfeitamente em substituição ao original já avariado. Ótimo atendimento. Recomendo a todos.”</h2><div class="quem">Mateus, há 5 meses</div></div>
+  <div class="outras"><div><p>“Fiz aqui o corte da chave de porta do meu carro, ficou impecável.”</p><div class="quem">GTS, há um ano</div></div></div>
+ </div>
+</section>
+<section class="passos cinza"><div class="wrap">
+ <h2>Simples, em três passos.</h2>
+ <ol><li><b>Liga ou envia mensagem</b><p>Diga que chave, comando ou fechadura precisa.</p></li><li><b>Preparamos</b><p>Confirmamos o preço e, se quiser, deixamos tudo pronto.</p></li><li><b>Levanta na loja</b><p>Passe na loja e leve no momento, sem esperas.</p></li></ol>
+</div></section>
+<section id="servicos"><div class="wrap">
+ <div class="svc-top">
+  <div class="big">Cópias de chaves</div>
+  <div><p>Chaves de casa, de segurança e de carro, feitas na hora ou por encomenda. Ligue antes e deixamos pronta.</p><a class="btn b1" href="tel:+351968539733">Ligar e pedir orçamento</a></div>
+ </div>
+ <h2 class="svc-h">Também fazemos</h2>
+ <div class="vitrine">
+  <figure class="v-carro"><img src="carro-chave.jpg" alt="Mão a abrir a porta de um carro com a chave" loading="lazy"><figcaption><b>Chaves de automóvel</b><span>Corte, comandos e pilhas</span></figcaption></figure>
+  <figure class="v-digital"><img src="digital.jpg" alt="Fechadura digital com leitor de impressão digital" loading="lazy"><figcaption><b>Fechaduras digitais</b><span>Instalação e configuração</span></figcaption></figure>
+  <figure class="v-miolo"><img src="miolo.jpg" alt="Cilindro de fechadura numa porta" loading="lazy"><figcaption><b>Fechaduras e cilindros</b><span>Troca e reparação</span></figcaption></figure>
+  <figure class="v-copias"><img src="copias.jpg" alt="Máquina de copiar chaves" loading="lazy"><figcaption><b>Cópias de chaves</b><span>Simples, de segurança e codificadas</span></figcaption></figure>
+ </div>
+</div></section>
+<section class="cinza" id="area"><div class="wrap area">
+ <div><h2>Onde estamos</h2><p>Rua de Santos Pousada 531, 4000-487 Porto</p><p class="small">Ligue antes para confirmar o horário: +351 968 539 733</p></div>
+ <div class="map"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Chaves%20Santos%20Pousada%20Rua%20de%20Santos%20Pousada%20531%2C%204000-487%20Porto&output=embed" title="Mapa de Chaves Santos Pousada"></iframe></div>
+</div></section>
+<div class="final">
+ <img src="carro.jpg" alt="Abertura de porta de automóvel">
+ <div class="wrap" style="width:100%"><div class="vidro">
+  <h2>Precisa de nós?</h2>
+  <a class="big" href="tel:+351968539733">+351 968 539 733</a>
+  <div class="ctas"><a class="btn b1" href="tel:+351968539733">Ligar agora</a></div>
+ </div></div>
+</div>
+</main>
+<footer><div class="wrap"><span>© 2027 Chaves Santos Pousada</span><span>Rua de Santos Pousada 531, 4000-487 Porto</span></div></footer>
+<div class="bar"><a class="btn b1" href="tel:+351968539733">Ligar</a><a class="btn b2" href="https://www.google.com/maps/search/?api=1&query=Chaves%20Santos%20Pousada%20Rua%20de%20Santos%20Pousada%20531%2C%204000-487%20Porto">Mapa</a></div>
+</body>
+</html>
