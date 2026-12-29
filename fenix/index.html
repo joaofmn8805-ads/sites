@@ -55,6 +55,8 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 /* Foto de ponta a ponta */
 .photo{position:relative;min-height:calc(100vh - 96px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
 .photo>img,.photo>.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero>img{object-position:40% 45%}
+.final>img{object-position:72% 40%}
 .photo::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(var(--tint),.18),transparent 60%)}
 .ph{display:flex;align-items:flex-start;justify-content:center;padding-top:var(--s12);text-align:center;padding:var(--s4);
  background:repeating-linear-gradient(135deg,var(--bg2) 0 16px,var(--bg) 16px 32px);color:var(--mut);font-size:var(--f4);font-weight:600;letter-spacing:.06em;text-transform:uppercase;border:1px dashed var(--mut)}
@@ -151,6 +153,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:
  .hero-panel{margin-bottom:var(--s3)}
  .live{display:none}
  .photo{min-height:calc(100svh - 96px)}
+ .hero{display:block;min-height:0}
+ .hero>img{position:relative;height:40svh;object-position:40% 45%}
+ .hero::after{display:none}
+ .hero .hero-panel{background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;padding:var(--s3) 0 var(--s4);margin:0}
 }
 @media(min-width:881px){.bar{display:none}body{padding-bottom:0}
  .hero{min-height:640px;align-items:center;background:var(--bg)}
