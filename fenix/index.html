@@ -128,6 +128,21 @@ legend,.campo>span{font-weight:700;margin-bottom:var(--s2);display:block}
 .lista div:first-of-type{border-top:1px solid var(--linha)}
 .lista b{font-weight:700}.lista span{color:var(--cinza);text-align:right}
 
+
+/* Serviços: destaque em texto + vitrine de fotos assimétrica */
+.svc-top{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8);align-items:end;margin-bottom:var(--s8)}
+.svc-top p{color:var(--cinza);margin-bottom:var(--s3);max-width:480px}
+.svc-h{margin-bottom:var(--s3)}
+.vitrine{display:grid;grid-template-columns:1fr 1fr .9fr;grid-template-rows:320px 280px;gap:var(--s2)}
+.vitrine figure{position:relative;overflow:hidden;border-radius:var(--r);background:var(--prata)}
+.vitrine img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.vitrine figure:hover img{transform:scale(1.03)}
+.v-carro{grid-column:1/3}.v-digital{grid-column:3;grid-row:1/3}
+.vitrine figcaption{position:absolute;left:var(--s2);bottom:var(--s2);right:var(--s2);max-width:max-content;padding:var(--s1) var(--s2);background:rgba(255,255,255,.78);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);border:1px solid rgba(255,255,255,.85);border-radius:var(--r);color:var(--preto)}
+.vitrine b{display:block}.vitrine span{font-size:var(--f4);color:var(--grafite)}
+.v-digital img{object-position:70% 50%}
+@media (prefers-reduced-motion:reduce){.vitrine img{transition:none}}
+
 /* Área */
 .area{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8);align-items:center}
 .area p{color:var(--cinza);margin-top:var(--s3)}
@@ -160,6 +175,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:
 .bar .btn{width:100%}
 
 @media(max-width:900px){
+ .svc-top{grid-template-columns:1fr;gap:var(--s3);margin-bottom:var(--s6)}
+ .vitrine{grid-template-columns:1fr 1fr;grid-template-rows:200px 240px 200px}
+ .v-carro{grid-column:1/-1}.v-digital{grid-column:2;grid-row:2/4}
  .orc-in,.passos ol{grid-template-columns:1fr;gap:var(--s4)}
  .faq-lado{position:static}
  :root{--f1:48px}
@@ -256,19 +274,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:
  </ol>
 </div></section>
 
-<section class="cinza" id="servicos"><div class="wrap svc">
- <div>
+<section class="cinza" id="servicos"><div class="wrap">
+ <div class="svc-top">
   <div class="big">Abertura de portas</div>
-  <p>Casa, apartamento e comércio, sem arrombar. Mande uma foto da fechadura no WhatsApp e respondemos com o valor.</p>
-  <a class="btn b1" href="https://wa.me/5511983031627?text=Ol%C3%A1%21%20Preciso%20de%20um%20chaveiro.%20Minha%20localiza%C3%A7%C3%A3o%20%C3%A9%3A%20">Pedir valor pelo WhatsApp</a>
+  <div><p>Nosso serviço mais chamado. Casa, apartamento e comércio, sem arrombar. Mande uma foto da fechadura no WhatsApp e respondemos com o valor.</p>
+  <a class="btn b1" href="https://wa.me/5511983031627?text=Ol%C3%A1%21%20Preciso%20de%20um%20chaveiro.%20Minha%20localiza%C3%A7%C3%A3o%20%C3%A9%3A%20">Pedir valor pelo WhatsApp</a></div>
  </div>
- <div class="lista">
-  <h2>Também fazemos</h2>
-  <div><b>Abertura de carros</b><span>No local</span></div>
-  <div><b>Chave quebrada na fechadura</b><span>Extração e conserto</span></div>
-  <div><b>Troca de fechaduras e miolos</b><span>Com garantia</span></div>
-  <div><b>Fechaduras digitais</b><span>Instalação e configuração</span></div>
-  <div><b>Cópias de chaves</b><span>Simples, tetra e segurança</span></div>
+ <h2 class="svc-h">Também fazemos</h2>
+ <div class="vitrine">
+  <figure class="v-carro"><img src="carro-chave.jpg" alt="Mão abrindo a porta de um carro branco com a chave" loading="lazy"><figcaption><b>Abertura de carros</b><span>Atendemos no local</span></figcaption></figure>
+  <figure class="v-digital"><img src="digital.jpg" alt="Fechadura digital com leitor de digital numa porta de madeira" loading="lazy"><figcaption><b>Fechaduras digitais</b><span>Instalação e configuração</span></figcaption></figure>
+  <figure class="v-miolo"><img src="miolo.jpg" alt="Miolo de fechadura numa porta escura" loading="lazy"><figcaption><b>Chave quebrada e troca de miolo</b><span>Extração e troca com garantia</span></figcaption></figure>
+  <figure class="v-copias"><img src="copias.jpg" alt="Máquina de copiar chaves e miolos de fechadura" loading="lazy"><figcaption><b>Cópias de chaves</b><span>Simples, tetra e segurança</span></figcaption></figure>
  </div>
 </div></section>
 
