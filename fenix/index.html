@@ -84,6 +84,32 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .outras .quem{margin-top:var(--s1)}
 
 section{padding:var(--s12) 0}
+/* Orçamento: seção preta, a parte interativa da página */
+.orc{background:var(--preto);color:#f1f3f5}
+.orc-in{display:grid;grid-template-columns:1fr 1.3fr;gap:var(--s8);align-items:start}
+.orc p{color:#b4bcc6;margin-top:var(--s2);max-width:400px}
+.orc .prefere{margin-top:var(--s6);color:#f1f3f5;font-weight:700}
+.prefere a{display:block;font-size:var(--f2);font-stretch:118%;font-weight:800;color:var(--placa);margin-top:var(--s1)}
+.orc-form{display:grid;gap:var(--s3)}
+fieldset{border:0}
+legend,.campo>span{font-weight:700;margin-bottom:var(--s2);display:block}
+.chips{display:flex;flex-wrap:wrap;gap:var(--s1)}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-flex;align-items:center;min-height:var(--s5);padding:var(--s1) var(--s2);border:1px solid #4b535d;border-radius:var(--r);cursor:pointer;color:#e3e6ea}
+.chips span:hover{border-color:#b4bcc6}
+.chips input:checked+span{background:var(--placa);border-color:var(--placa);color:var(--preto);font-weight:700}
+.chips input:focus-visible+span{outline:3px solid #7fa8e6;outline-offset:2px}
+.campo select{width:100%;height:var(--s6);padding:0 var(--s2);background:#1a1d21;color:#f1f3f5;border:1px solid #4b535d;border-radius:var(--r);font:inherit}
+.orc .btn{justify-self:start;border:0;cursor:pointer;font:inherit;font-weight:700}
+
+/* Três passos */
+.passos h2{margin-bottom:var(--s6);max-width:640px}
+.passos ol{list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4)}
+.passos li{counter-increment:p;position:relative;padding-top:var(--s10)}
+.passos li::before{content:counter(p);position:absolute;top:0;left:0;font-size:var(--f1);line-height:1;font-weight:800;font-stretch:118%;color:var(--placa);-webkit-text-stroke:2px var(--preto)}
+.passos b{display:block;font-size:var(--f2);font-stretch:118%;font-weight:800;line-height:1.15;margin:var(--s2) 0 var(--s1)}
+.passos p{color:var(--cinza)}
+
 .cinza{background:var(--prata)}
 
 /* As três dúvidas de quem está trancado */
@@ -134,6 +160,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:
 .bar .btn{width:100%}
 
 @media(max-width:900px){
+ .orc-in,.passos ol{grid-template-columns:1fr;gap:var(--s4)}
  .faq-lado{position:static}
  :root{--f1:48px}
  body{padding-bottom:var(--s8)}
@@ -196,13 +223,37 @@ footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:
  </div>
 </section>
 
-<section class="duvidas"><div class="wrap">
- <h2>Quem está trancado quer saber três coisas.</h2>
- <div class="tres">
-  <div><b>Quanto demora?</b><p>Atendimento móvel 24 horas. Dizemos o tempo estimado na ligação e avisamos você no caminho.</p></div>
-  <div><b>Vai estragar a porta?</b><p>Não. Abertura com técnica profissional, sem arrombar. Na maioria dos casos nem é preciso trocar o miolo.</p></div>
-  <div><b>Quanto custa?</b><p>O valor é combinado antes do serviço. A maioria fica entre R$ 100 e R$ 300, conforme a fechadura e o horário.</p></div>
+<!-- Orçamento: escolhe a situação e o bairro, abre o WhatsApp com a mensagem pronta -->
+<section class="orc" id="orcamento"><div class="wrap orc-in">
+ <div>
+  <h2>Diga o que aconteceu e mandamos o valor.</h2>
+  <p>Escolha a situação e o seu bairro. O WhatsApp abre com a mensagem pronta, é só enviar.</p>
+  <p class="prefere">Prefere ligar?<a href="tel:+5511983031627">(11) 98303-1627</a></p>
  </div>
+ <form id="orcf" class="orc-form">
+  <fieldset><legend>O que aconteceu?</legend>
+   <div class="chips">
+    <label><input type="radio" name="sit" value="Estou trancado do lado de fora de casa" checked><span>Fiquei trancado fora de casa</span></label>
+    <label><input type="radio" name="sit" value="Tranquei o carro com a chave dentro"><span>Carro trancado com a chave dentro</span></label>
+    <label><input type="radio" name="sit" value="A chave quebrou dentro da fechadura"><span>Chave quebrou na fechadura</span></label>
+    <label><input type="radio" name="sit" value="Perdi a chave e quero trocar a fechadura"><span>Perdi a chave, quero trocar o segredo</span></label>
+    <label><input type="radio" name="sit" value="Quero instalar uma fechadura digital"><span>Instalar fechadura digital</span></label>
+    <label><input type="radio" name="sit" value="Preciso de cópias de chave"><span>Cópia de chave</span></label>
+   </div>
+  </fieldset>
+  <label class="campo"><span>Seu bairro</span><select name="bairro"><option>Butantã</option><option>Vila Sônia</option><option>Morumbi</option><option>Jardim Bonfiglioli</option><option>Rio Pequeno</option><option>Raposo Tavares</option><option>Campo Limpo</option><option>Jardim Monte Kemel</option><option>Vila Indiana</option><option>Jaguaré</option><option>Outro bairro</option></select></label>
+  <button class="btn b1" type="submit">Pedir valor no WhatsApp</button>
+ </form>
+</div></section>
+
+<!-- Como funciona: é mesmo uma sequência, por isso numerada -->
+<section class="passos cinza"><div class="wrap">
+ <h2>Do aperto à porta aberta em três passos.</h2>
+ <ol>
+  <li><b>Você chama</b><p>Ligue ou mande sua localização no WhatsApp. Atendemos a qualquer hora.</p></li>
+  <li><b>Combinamos o valor</b><p>Você sabe quanto vai pagar antes de o chaveiro sair. Sem surpresa na hora.</p></li>
+  <li><b>Abrimos sem estragar</b><p>O chaveiro chega, abre a porta ou o carro sem arrombar e você paga por Pix, dinheiro ou cartão.</p></li>
+ </ol>
 </div></section>
 
 <section class="cinza" id="servicos"><div class="wrap svc">
@@ -256,5 +307,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:
 <footer><div class="wrap"><span>© 2027 Chaveiro Fênix 24 Horas, chaveiro 24 horas em Butantã, São Paulo</span><span>R. David Ben Gurion, 45 - São Paulo, SP</span></div></footer>
 
 <div class="bar"><a class="btn b1" href="tel:+5511983031627">Ligar</a><a class="btn b2" href="https://wa.me/5511983031627?text=Ol%C3%A1%21%20Preciso%20de%20um%20chaveiro.%20Minha%20localiza%C3%A7%C3%A3o%20%C3%A9%3A%20">WhatsApp</a></div>
+<script>
+document.getElementById('orcf').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;
+var t='Olá! '+f.sit.value+'. Estou em '+f.bairro.value+'. Quanto fica?';
+window.location.href='https://wa.me/5511983031627?text='+encodeURIComponent(t);});
+</script>
 </body>
 </html>
