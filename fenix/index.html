@@ -67,7 +67,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 @media (prefers-reduced-motion:reduce){.hero .txt>*{animation:none}html{scroll-behavior:auto}}
 
 /* Faixa amarela com o recorte de uma chave na borda */
-.placa{position:relative;background:var(--placa);color:var(--preto);padding:var(--s10) 0 var(--s8);margin-top:var(--s4)}
+.placa{position:relative;background:var(--placa);color:var(--preto);padding:var(--s10) 0 var(--s8)}
 .placa svg.dentes{position:absolute;left:0;right:0;top:-23px;width:100%;height:24px;display:block}
 .placa .wrap{display:grid;grid-template-columns:auto 1fr 1fr;gap:var(--s8);align-items:start}
 .nota .big{font-size:var(--f1)}
@@ -105,6 +105,8 @@ section{padding:var(--s12) 0}
 
 /* Perguntas */
 .faq{display:grid;grid-template-columns:1fr 2fr;gap:var(--s8);align-items:start}
+.faq-lado{position:sticky;top:var(--s12)}
+.faq-lado p{color:var(--cinza);margin:var(--s2) 0 var(--s3)}
 details{border-bottom:1px solid var(--linha);padding:var(--s3) 0}
 details:first-of-type{border-top:1px solid var(--linha)}
 summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:var(--s2)}
@@ -127,6 +129,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:
 .bar .btn{width:100%}
 
 @media(max-width:900px){
+ .faq-lado{position:static}
  :root{--f1:48px}
  body{padding-bottom:var(--s8)}
  .bar{display:grid}
@@ -214,7 +217,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:
 </div></section>
 
 <section class="cinza"><div class="wrap faq">
- <h2>Perguntas frequentes</h2>
+ <div class="faq-lado"><h2>Perguntas frequentes</h2><p>Não achou sua dúvida? Pergunte direto para o chaveiro.</p><a class="btn b2" href="https://wa.me/5511983031627?text=Ol%C3%A1%21%20Preciso%20de%20um%20chaveiro.%20Minha%20localiza%C3%A7%C3%A3o%20%C3%A9%3A%20">Perguntar no WhatsApp</a></div>
  <div>
   <details><summary>Vocês atendem de madrugada e em feriado?</summary><p>Sim. O atendimento é 24 horas, todos os dias, inclusive madrugadas, fins de semana e feriados.</p></details>
   <details><summary>Quanto custa abrir uma porta?</summary><p>Depende do tipo de fechadura e do horário. A maioria dos serviços fica entre R$ 100 e R$ 300, e o valor é combinado antes de começarmos.</p></details>
