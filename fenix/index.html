@@ -53,18 +53,23 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .b2:hover{background:var(--azul);color:#fff}
 
 /* Topo: promessa à esquerda, foto à direita */
-.hero{display:grid;grid-template-columns:1.1fr .9fr;height:min(calc(100vh - 96px),820px);min-height:600px}
-.hero .txt{display:flex;flex-direction:column;justify-content:center;padding:var(--s8) var(--s8) var(--s8) max(var(--s3),calc((100vw - 1152px)/2 + var(--s3)))}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;height:min(calc(100vh - 96px),760px);min-height:600px}
+.hero .txt{display:flex;flex-direction:column;justify-content:space-between;gap:var(--s4);padding:var(--s4) var(--s8) var(--s4) max(var(--s3),calc((100vw - 1152px)/2 + var(--s3)))}
+.status{display:flex;align-items:center;gap:var(--s1);font-weight:700;font-size:var(--f4)}
+.status i{width:8px;height:8px;border-radius:50%;background:#1f8a4c;display:block}
+.fatos{display:grid;grid-template-columns:repeat(3,auto);gap:var(--s4);justify-content:start;border-top:1px solid var(--linha);padding-top:var(--s3)}
+.fatos b{display:block;font-size:var(--f2);font-stretch:118%;font-weight:800;line-height:1.15}
+.fatos span{font-size:var(--f4);color:var(--cinza)}
 .hero p{margin:var(--s3) 0 var(--s4);color:var(--cinza);max-width:480px}
 .ctas{display:flex;gap:var(--s2);flex-wrap:wrap}
 .hero .foto{position:relative;overflow:hidden;background:var(--prata)}
 .hero .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 45%}
 .tag{position:absolute;left:var(--s3);bottom:var(--s3);padding:var(--s2) var(--s3);background:rgba(255,255,255,.72);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);border:1px solid rgba(255,255,255,.8);border-radius:var(--r);color:var(--preto)}
 .tag b{font-size:var(--f2);font-stretch:118%;font-weight:800;margin-right:var(--s1)}
-.hero .txt>*{animation:sobe .7s cubic-bezier(.2,.7,.2,1) both}
-.hero .txt>*:nth-child(2){animation-delay:.08s}.hero .txt>*:nth-child(3){animation-delay:.16s}
+.hero .meio>*{animation:sobe .7s cubic-bezier(.2,.7,.2,1) both}
+.hero .meio>*:nth-child(2){animation-delay:.08s}.hero .meio>*:nth-child(3){animation-delay:.16s}
 @keyframes sobe{from{opacity:0;transform:translateY(16px)}}
-@media (prefers-reduced-motion:reduce){.hero .txt>*{animation:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.hero .meio>*{animation:none}html{scroll-behavior:auto}}
 
 /* Faixa amarela com o recorte de uma chave na borda */
 .placa{position:relative;background:var(--placa);color:var(--preto);padding:var(--s10) 0 var(--s8)}
@@ -138,7 +143,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:
  .hcall>a:first-child{display:none}
  .tag{left:var(--s2);bottom:var(--s2);padding:var(--s1) var(--s2)}
  .hero .foto{order:-1;height:40svh}
- .hero .txt{padding:var(--s4) var(--s3) var(--s6)}
+ .hero .txt{padding:var(--s3) var(--s3) var(--s6)}
+ .fatos{grid-template-columns:1fr 1fr;gap:var(--s3)}
+ .fatos div:last-child{grid-column:1/-1}
  .placa .wrap,.tres,.svc,.area,.faq{grid-template-columns:1fr;gap:var(--s4)}
  section{padding:var(--s8) 0}
  .placa{padding:var(--s8) 0 var(--s6)}
@@ -159,22 +166,29 @@ footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:
 <main>
 <div class="hero">
  <div class="txt">
+  <div class="status"><i></i>Atendendo agora, 24 horas</div>
+  <div class="meio">
   <h1>Trancado do lado de fora? Chegamos rápido.</h1>
   <p>Chaveiro 24 horas em Butantã. Abrimos portas e carros sem danificar a fechadura, com o preço combinado antes de começar, inclusive de madrugada e em feriados.</p>
   <div class="ctas">
    <a class="btn b1" href="tel:+5511983031627">Ligar agora</a>
    <a class="btn b2" href="https://wa.me/5511983031627?text=Ol%C3%A1%21%20Preciso%20de%20um%20chaveiro.%20Minha%20localiza%C3%A7%C3%A3o%20%C3%A9%3A%20">Mandar localização no WhatsApp</a>
   </div>
+  </div>
+  <div class="fatos">
+   <div><b>4,9</b><span>no Google, 273 avaliações</span></div>
+   <div><b>Sem danos</b><span>abertura sem arrombar</span></div>
+   <div><b>Preço antes</b><span>entre R$ 100 e R$ 300</span></div>
+  </div>
  </div>
  <div class="foto">
   <img src="porta.jpg" alt="Chaveiro abrindo uma porta">
-  <div class="tag"><b>4,9</b>no Google, 273 avaliações</div>
  </div>
 </div>
 
 <!-- Assinatura: faixa amarela de placa de chaveiro, borda com os dentes de uma chave -->
 <section class="placa" id="avaliacoes" aria-label="Avaliações no Google">
- <svg class="dentes" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true"><path fill="#f2c230" d="M0 24V14h120l12-12h28l10 10h40l14-14h22l12 12h80l10-8h30l16 14h70l12-12h26l14 10h120l12-12h20l10 10h60l14-12h28l12 12h90l10-10h34l14 12h100l12-10h22l12 8h102v14z"/></svg>
+ <svg class="dentes" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true"><path fill="#f2c230" d="M0 24V14h120l12-12h28l10 10h40l14-14h22l12 12h80l10-8h30l16 14h70l12-12h26l14 10h120l12-12h20l10 10h60l14-12h28l12 12h90l10-10h34l14 12h100l12-10h22l12 8H1200V24z"/></svg>
  <div class="wrap">
   <div class="nota"><div class="big">4,9</div><p>de 5 no Google</p><p class="small">273 avaliações</p></div>
   <div class="destaque"><h2>“O Luiz me socorreu em pleno feriado, só tenho a agradecer! Atencioso, educado, indico demais o serviço.”</h2><div class="quem">Ana, há 1 mês, 5 estrelas</div></div>
