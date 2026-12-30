@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Serralheria Santos 24 Horas, serralheria em Jardim Rosana</title>
+<meta name="description" content="Serralheria em Jardim Rosana, São Paulo. Portões, grades, guarda-corpos e estruturas metálicas sob medida. Nota 4,9 no Google com 105 avaliações.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Serralheria Santos 24 Horas","telephone":"+5511913176688","address":{"@type":"PostalAddress","streetAddress":"R. Cândida Bernaldo de Jesus, 213 - Jardim Rosana, São Paulo, SP","addressLocality":"São Paulo","addressRegion":"SP","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"105"}}</script>
+<style>
+/* Tokens. Grade de 8 px; quatro tamanhos de fonte. */
+:root{
+ --f1:72px;--f2:28px;--f3:16px;--f4:13px;
+ --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:40px;--s6:48px;--s8:64px;--s10:80px;--s12:96px;
+ --placa:#f08a24;   /* laranja de faísca de solda */
+ --latao:#8a3f00;   /* ferrugem escura, destaque sobre prata */
+ --azul:#1e4c8f;    /* azul de uniforme */
+ --preto:#000;
+ --grafite:#23272d; /* texto */
+ --cinza:#4b535d;   /* texto secundário */
+ --prata:#e3e6ea;
+ --nevoa:#f4f5f7;
+ --linha:rgba(35,39,45,.16);
+ --r:4px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Archivo,system-ui,sans-serif;font-size:var(--f3);line-height:1.5;color:var(--grafite);background:var(--nevoa);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--azul);outline-offset:3px;border-radius:var(--r)}
+.wrap{max-width:1152px;margin:0 auto;padding:0 var(--s3)}
+h1,h2,.big{font-stretch:118%;font-weight:800;letter-spacing:-.02em}
+h1{font-size:var(--f1);line-height:1}
+h2{font-size:var(--f2);line-height:1.15}
+.big{font-size:var(--f1);line-height:1}
+.small{font-size:var(--f4)}
+.demo{font-size:var(--f4);text-align:center;padding:var(--s1) var(--s2);background:var(--prata);color:var(--cinza)}
+
+/* Cabeçalho de vidro */
+header{position:sticky;top:0;z-index:20;background:rgba(244,245,247,.8);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:var(--s8);gap:var(--s2)}
+.brand{font-weight:800;font-stretch:118%}
+.hcall{display:flex;align-items:center;gap:var(--s2);font-weight:700}
+.hcall .btn{height:var(--s5)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;height:var(--s6);padding:0 var(--s3);border-radius:var(--r);font-weight:700}
+.b1{background:var(--placa);color:var(--preto)}
+.b1:hover{background:#ffd24a}
+.b2{border:2px solid var(--azul);color:var(--azul)}
+.b2:hover{background:var(--azul);color:#fff}
+
+/* Topo: promessa à esquerda, foto à direita */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;height:min(calc(100vh - 96px),760px);min-height:600px}
+.hero .txt{display:flex;flex-direction:column;justify-content:space-between;gap:var(--s4);padding:var(--s4) var(--s8) var(--s4) max(var(--s3),calc((100vw - 1152px)/2 + var(--s3)))}
+.status{display:flex;align-items:center;gap:var(--s1);font-weight:700;font-size:var(--f4)}
+.status i{width:8px;height:8px;border-radius:50%;background:#1f8a4c;display:block}
+.fatos{display:grid;grid-template-columns:repeat(3,auto);gap:var(--s4);justify-content:start;border-top:1px solid var(--linha);padding-top:var(--s3)}
+.fatos b{display:block;font-size:var(--f2);font-stretch:118%;font-weight:800;line-height:1.15}
+.fatos span{font-size:var(--f4);color:var(--cinza)}
+.hero p{margin:var(--s3) 0 var(--s4);color:var(--cinza);max-width:480px}
+.ctas{display:flex;gap:var(--s2);flex-wrap:wrap}
+.hero .foto{position:relative;overflow:hidden;background:var(--prata)}
+.hero .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 45%}
+.tag{position:absolute;left:var(--s3);bottom:var(--s3);padding:var(--s2) var(--s3);background:rgba(255,255,255,.72);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);border:1px solid rgba(255,255,255,.8);border-radius:var(--r);color:var(--preto)}
+.tag b{font-size:var(--f2);font-stretch:118%;font-weight:800;margin-right:var(--s1)}
+.hero .meio>*{animation:sobe .7s cubic-bezier(.2,.7,.2,1) both}
+.hero .meio>*:nth-child(2){animation-delay:.08s}.hero .meio>*:nth-child(3){animation-delay:.16s}
+@keyframes sobe{from{opacity:0;transform:translateY(16px)}}
+@media (prefers-reduced-motion:reduce){.hero .meio>*{animation:none}html{scroll-behavior:auto}}
+
+/* Faixa amarela com o recorte de uma chave na borda */
+.placa{position:relative;background:var(--placa);color:var(--preto);padding:var(--s10) 0 var(--s8)}
+.placa svg.dentes{position:absolute;left:0;right:0;top:-23px;width:100%;height:24px;display:block}
+.placa .wrap{display:grid;grid-template-columns:auto 1fr 1fr;gap:var(--s8);align-items:start}
+.nota .big{font-size:var(--f1)}
+.nota p{font-weight:700}
+.destaque h2{font-weight:700;font-stretch:100%;letter-spacing:0}
+.quem{margin-top:var(--s2);font-size:var(--f4);font-weight:700}
+.outras>div{padding:var(--s2) 0;border-top:1px solid rgba(0,0,0,.22)}
+.outras>div:last-child{border-bottom:1px solid rgba(0,0,0,.22)}
+.outras .quem{margin-top:var(--s1)}
+
+section{padding:var(--s12) 0}
+/* Orçamento: seção preta, a parte interativa da página */
+.orc{background:var(--preto);color:#f1f3f5}
+.orc-in{display:grid;grid-template-columns:1fr 1.3fr;gap:var(--s8);align-items:start}
+.orc p{color:#b4bcc6;margin-top:var(--s2);max-width:400px}
+.orc .prefere{margin-top:var(--s6);color:#f1f3f5;font-weight:700}
+.prefere a{display:block;font-size:var(--f2);font-stretch:118%;font-weight:800;color:var(--placa);margin-top:var(--s1)}
+.orc-form{display:grid;gap:var(--s3)}
+fieldset{border:0}
+legend,.campo>span{font-weight:700;margin-bottom:var(--s2);display:block}
+.chips{display:flex;flex-wrap:wrap;gap:var(--s1)}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-flex;align-items:center;min-height:var(--s5);padding:var(--s1) var(--s2);border:1px solid #4b535d;border-radius:var(--r);cursor:pointer;color:#e3e6ea}
+.chips span:hover{border-color:#b4bcc6}
+.chips input:checked+span{background:var(--placa);border-color:var(--placa);color:var(--preto);font-weight:700}
+.chips input:focus-visible+span{outline:3px solid #7fa8e6;outline-offset:2px}
+.campo select{width:100%;height:var(--s6);padding:0 var(--s2);background:#1a1d21;color:#f1f3f5;border:1px solid #4b535d;border-radius:var(--r);font:inherit}
+.orc .btn{justify-self:start;border:0;cursor:pointer;font:inherit;font-weight:700}
+
+/* Três passos */
+.passos h2{margin-bottom:var(--s6);max-width:640px}
+.passos ol{list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4)}
+.passos li{counter-increment:p;position:relative;padding-top:var(--s10)}
+.passos li::before{content:counter(p);position:absolute;top:0;left:0;font-size:var(--f1);line-height:1;font-weight:800;font-stretch:118%;color:var(--placa);-webkit-text-stroke:2px var(--preto)}
+.passos b{display:block;font-size:var(--f2);font-stretch:118%;font-weight:800;line-height:1.15;margin:var(--s2) 0 var(--s1)}
+.passos p{color:var(--cinza)}
+
+.cinza{background:var(--prata)}
+
+/* As três dúvidas de quem está trancado */
+.duvidas h2{max-width:640px;margin-bottom:var(--s6)}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4)}
+.tres div{border-top:3px solid var(--azul);padding-top:var(--s3)}
+.tres b{display:block;font-size:var(--f2);font-stretch:118%;font-weight:800;line-height:1.15;margin-bottom:var(--s1)}
+.tres p{color:var(--cinza)}
+
+/* Serviços */
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8);align-items:start}
+.svc .big{margin-bottom:var(--s3)}
+.svc p{color:var(--cinza);max-width:440px;margin-bottom:var(--s4)}
+.lista h2{margin-bottom:var(--s2)}
+.lista div{display:flex;justify-content:space-between;gap:var(--s2);padding:var(--s2) 0;border-bottom:1px solid var(--linha)}
+.lista div:first-of-type{border-top:1px solid var(--linha)}
+.lista b{font-weight:700}.lista span{color:var(--cinza);text-align:right}
+
+
+/* Serviços: destaque em texto + vitrine de fotos assimétrica */
+.svc-top{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8);align-items:end;margin-bottom:var(--s8)}
+.svc-top p{color:var(--cinza);margin-bottom:var(--s3);max-width:480px}
+.svc-h{margin-bottom:var(--s3)}
+.vitrine{display:grid;grid-template-columns:1fr 1fr .9fr;grid-template-rows:320px 280px;gap:var(--s2)}
+.vitrine figure{position:relative;overflow:hidden;border-radius:var(--r);background:var(--prata)}
+.vitrine img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.vitrine figure:hover img{transform:scale(1.03)}
+.v-carro{grid-column:1/3}.v-digital{grid-column:3;grid-row:1/3}
+.vitrine figcaption{position:absolute;left:var(--s2);bottom:var(--s2);right:var(--s2);max-width:max-content;padding:var(--s1) var(--s2);background:rgba(255,255,255,.78);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);border:1px solid rgba(255,255,255,.85);border-radius:var(--r);color:var(--preto)}
+.vitrine b{display:block}.vitrine span{font-size:var(--f4);color:var(--grafite)}
+.v-digital img{object-position:70% 50%}
+@media (prefers-reduced-motion:reduce){.vitrine img{transition:none}}
+
+/* Área */
+.area{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8);align-items:center}
+.area p{color:var(--cinza);margin-top:var(--s3)}
+.map{aspect-ratio:4/3;border:1px solid var(--linha);border-radius:var(--r);overflow:hidden;background:var(--prata)}
+.map iframe{width:100%;height:100%;border:0}
+
+/* Perguntas */
+.faq{display:grid;grid-template-columns:1fr 2fr;gap:var(--s8);align-items:start}
+.faq-lado{position:sticky;top:var(--s12)}
+.faq-lado p{color:var(--cinza);margin:var(--s2) 0 var(--s3)}
+details{border-bottom:1px solid var(--linha);padding:var(--s3) 0}
+details:first-of-type{border-top:1px solid var(--linha)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:var(--s2)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--azul);font-weight:800}
+details[open] summary::after{content:"−"}
+details p{color:var(--cinza);margin-top:var(--s2);max-width:640px}
+
+/* Chamada final sobre a foto */
+.final{position:relative;min-height:640px;display:flex;align-items:center;overflow:hidden;isolation:isolate;padding:var(--s8) 0}
+.final>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 40%;z-index:-1}
+.vidro{width:fit-content;max-width:100%;padding:var(--s6);background:rgba(255,255,255,.74);backdrop-filter:blur(20px) saturate(1.2);-webkit-backdrop-filter:blur(20px) saturate(1.2);border:1px solid rgba(255,255,255,.8);border-radius:var(--r);color:var(--preto)}
+.vidro .big{white-space:nowrap;display:block;margin:var(--s2) 0 var(--s4)}
+
+.final::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.5),rgba(0,0,0,0) 75%)}
+.vidro .linha{display:flex;gap:var(--s3);flex-wrap:wrap;margin-top:var(--s4);padding-top:var(--s3);border-top:1px solid rgba(0,0,0,.14);font-size:var(--f4);font-weight:700}
+.vidro .linha i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#1f8a4c;margin-right:var(--s1)}
+footer{background:var(--preto);color:#b4bcc6;padding:var(--s8) 0 var(--s4)}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:var(--s6)}
+footer b{display:block;color:#f1f3f5;margin-bottom:var(--s2)}
+footer .marca{font-size:var(--f2);line-height:1.15;font-stretch:118%;font-weight:800;color:var(--placa)}
+footer a,footer .cols span{display:block;margin-bottom:var(--s1)}
+footer a:hover{color:#fff}
+footer p{max-width:400px}
+footer .fim{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:wrap;margin-top:var(--s6);padding-top:var(--s3);border-top:1px solid #2a2f36;font-size:var(--f4)}
+
+/* Barra fixa no celular */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;grid-template-columns:1fr 1fr;gap:var(--s1);padding:var(--s1);background:rgba(244,245,247,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--linha)}
+.bar .btn{width:100%}
+
+@media(max-width:900px){
+ footer .cols{grid-template-columns:1fr;gap:var(--s4)}
+ .vidro .big{font-size:var(--f2)}
+ .final::before{background:rgba(0,0,0,.35)}
+ .svc-top{grid-template-columns:1fr;gap:var(--s3);margin-bottom:var(--s6)}
+ .vitrine{grid-template-columns:1fr 1fr;grid-template-rows:200px 240px 200px}
+ .v-carro{grid-column:1/-1}.v-digital{grid-column:2;grid-row:2/4}
+ .orc-in,.passos ol{grid-template-columns:1fr;gap:var(--s4)}
+ .faq-lado{position:static}
+ :root{--f1:48px}
+ body{padding-bottom:var(--s8)}
+ .bar{display:grid}
+ .hcall .btn{display:none}
+ .hero{grid-template-columns:1fr;height:auto;min-height:0}
+ .hcall>a:first-child{display:none}
+ .tag{left:var(--s2);bottom:var(--s2);padding:var(--s1) var(--s2)}
+ .hero .foto{order:-1;height:40svh}
+ .hero .txt{padding:var(--s3) var(--s3) var(--s6)}
+ .fatos{grid-template-columns:1fr 1fr;gap:var(--s3)}
+ .fatos div:last-child{grid-column:1/-1}
+ .placa .wrap,.tres,.svc,.area,.faq{grid-template-columns:1fr;gap:var(--s4)}
+ section{padding:var(--s8) 0}
+ .placa{padding:var(--s8) 0 var(--s6)}
+ .vidro{padding:var(--s3)}
+ .final{min-height:520px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Site de demonstração criado para Serralheria Santos 24 Horas. Textos e avaliações vêm do perfil público no Google.</div>
+
+<header><div class="wrap">
+ <a class="brand" href="#">Serralheria Santos 24 Horas</a>
+ <div class="hcall"><a href="tel:+5511913176688">(11) 91317-6688</a><a class="btn b1" href="tel:+5511913176688">Ligar</a></div>
+</div></header>
+
+<main>
+<div class="hero">
+ <div class="txt">
+  <div class="status"><i></i>Orçamento pelo WhatsApp</div>
+  <div class="meio">
+  <h1>Portão, grade e guarda&#8209;corpo sob medida.</h1>
+  <p>Serralheria em Jardim Rosana. Fabricamos e instalamos em ferro, alumínio e aço, e fazemos consertos e solda. Mande uma foto do local com as medidas e respondemos com o orçamento.</p>
+  <div class="ctas">
+   <a class="btn b1" href="#orcamento">Pedir orçamento</a>
+   <a class="btn b2" href="tel:+5511913176688">Ligar (11) 91317-6688</a>
+  </div>
+  </div>
+  <div class="fatos">
+   <div><b>4,9</b><span>no Google, 105 avaliações</span></div>
+   <div><b>Sob medida</b><span>feito para o seu vão</span></div>
+   <div><b>Por foto</b><span>orçamento pelo WhatsApp</span></div>
+  </div>
+ </div>
+ <div class="foto">
+  <img src="portao.jpg" alt="Portão de ferro sob medida">
+ </div>
+</div>
+
+<!-- Assinatura: faixa laranja de faísca, borda com as lanças de uma grade -->
+<section class="placa" id="avaliacoes" aria-label="Avaliações no Google">
+ <svg class="dentes" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true"><path fill="#f08a24" d="M0 24V20H1200V24ZM6 20V9L9 2L12 9V20ZM30 20V9L33 2L36 9V20ZM54 20V9L57 2L60 9V20ZM78 20V9L81 2L84 9V20ZM102 20V9L105 2L108 9V20ZM126 20V9L129 2L132 9V20ZM150 20V9L153 2L156 9V20ZM174 20V9L177 2L180 9V20ZM198 20V9L201 2L204 9V20ZM222 20V9L225 2L228 9V20ZM246 20V9L249 2L252 9V20ZM270 20V9L273 2L276 9V20ZM294 20V9L297 2L300 9V20ZM318 20V9L321 2L324 9V20ZM342 20V9L345 2L348 9V20ZM366 20V9L369 2L372 9V20ZM390 20V9L393 2L396 9V20ZM414 20V9L417 2L420 9V20ZM438 20V9L441 2L444 9V20ZM462 20V9L465 2L468 9V20ZM486 20V9L489 2L492 9V20ZM510 20V9L513 2L516 9V20ZM534 20V9L537 2L540 9V20ZM558 20V9L561 2L564 9V20ZM582 20V9L585 2L588 9V20ZM606 20V9L609 2L612 9V20ZM630 20V9L633 2L636 9V20ZM654 20V9L657 2L660 9V20ZM678 20V9L681 2L684 9V20ZM702 20V9L705 2L708 9V20ZM726 20V9L729 2L732 9V20ZM750 20V9L753 2L756 9V20ZM774 20V9L777 2L780 9V20ZM798 20V9L801 2L804 9V20ZM822 20V9L825 2L828 9V20ZM846 20V9L849 2L852 9V20ZM870 20V9L873 2L876 9V20ZM894 20V9L897 2L900 9V20ZM918 20V9L921 2L924 9V20ZM942 20V9L945 2L948 9V20ZM966 20V9L969 2L972 9V20ZM990 20V9L993 2L996 9V20ZM1014 20V9L1017 2L1020 9V20ZM1038 20V9L1041 2L1044 9V20ZM1062 20V9L1065 2L1068 9V20ZM1086 20V9L1089 2L1092 9V20ZM1110 20V9L1113 2L1116 9V20ZM1134 20V9L1137 2L1140 9V20ZM1158 20V9L1161 2L1164 9V20ZM1182 20V9L1185 2L1188 9V20Z"/></svg>
+ <div class="wrap">
+  <div class="nota"><div class="big">4,9</div><p>de 5 no Google</p><p class="small">105 avaliações</p></div>
+  <div class="destaque"><h2>“Um excelente trabalho. O serralheiro muito atencioso fez todo o processo do portão do meu comércio com perfeição, fiquei muito satisfeito com o resultado. Pode confiar, super recomendo.”</h2><div class="quem">Nilson Oliveira de Souza, há 1 mês, 5 estrelas</div></div>
+  <div class="outras"><div><p>“Atendimento impecável! Super educado, prestativo e ágil. Veio até minha casa rapidamente e resolveu tudo com muita eficiência. Recomendo!”</p><div class="quem">Amorcaiçara, há 9 meses</div></div><div><p>“Ótimo trabalho, excelente atendimento, rapidez no serviço. Nota 10, parabéns.”</p><div class="quem">Uallas Oliveira Teixeira, há 2 meses</div></div></div>
+ </div>
+</section>
+
+<!-- Orçamento: escolhe serviço, material e bairro, abre o WhatsApp com a mensagem pronta -->
+<section class="orc" id="orcamento"><div class="wrap orc-in">
+ <div>
+  <h2>Conte o que precisa e mandamos o orçamento.</h2>
+  <p>Escolha o serviço, o material e o bairro. O WhatsApp abre com a mensagem pronta. Depois é só mandar uma foto do local.</p>
+  <p class="prefere">Prefere ligar?<a href="tel:+5511913176688">(11) 91317-6688</a></p>
+ </div>
+ <form id="orcf" class="orc-form">
+  <fieldset><legend>O que você precisa?</legend>
+   <div class="chips">
+    <label><input type="radio" name="sit" value="portão novo" checked><span>Portão novo</span></label>
+    <label><input type="radio" name="sit" value="portão automático"><span>Portão automático</span></label>
+    <label><input type="radio" name="sit" value="grade para janela ou porta"><span>Grade para janela ou porta</span></label>
+    <label><input type="radio" name="sit" value="guarda-corpo ou corrimão"><span>Guarda-corpo ou corrimão</span></label>
+    <label><input type="radio" name="sit" value="cobertura ou estrutura metálica"><span>Cobertura ou estrutura</span></label>
+    <label><input type="radio" name="sit" value="conserto ou solda"><span>Conserto ou solda</span></label>
+   </div>
+  </fieldset>
+  <label class="campo"><span>Material</span><select name="mat"><option>Ferro</option><option>Alumínio</option><option>Aço inox</option><option>Ainda não sei</option></select></label>
+  <label class="campo"><span>Seu bairro</span><select name="bairro"><option>Jardim Rosana</option><option>Campo Limpo</option><option>Capão Redondo</option><option>Vila Andrade</option><option>Jardim São Luís</option><option>Vila Sônia</option><option>Morumbi</option><option>Taboão da Serra</option><option>Outro bairro</option></select></label>
+  <button class="btn b1" type="submit">Pedir orçamento no WhatsApp</button>
+ </form>
+</div></section>
+
+<!-- Como funciona: é mesmo uma sequência, por isso numerada -->
+<section class="passos cinza"><div class="wrap">
+ <h2>Do pedido à instalação em três passos.</h2>
+ <ol>
+  <li><b>Mande foto e medidas</b><p>Uma foto do vão com a largura e a altura aproximadas já bastam para um primeiro valor.</p></li>
+  <li><b>Orçamento e medição</b><p>Combinamos o valor e, se for preciso, a medição no local antes de fabricar.</p></li>
+  <li><b>Fabricação e instalação</b><p>Fazemos a peça sob medida e instalamos no dia combinado.</p></li>
+ </ol>
+</div></section>
+
+<section class="cinza" id="servicos"><div class="wrap">
+ <div class="svc-top">
+  <div class="big">Portões sob medida</div>
+  <div><p>De correr, basculante, pivotante ou social, em ferro ou alumínio, com ou sem motor. Mande a foto do vão e respondemos com o orçamento.</p>
+  <a class="btn b1" href="https://wa.me/5511913176688?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20serralheria.">Pedir orçamento pelo WhatsApp</a></div>
+ </div>
+ <h2 class="svc-h">Também fazemos</h2>
+ <div class="vitrine">
+  <figure class="v-carro"><img src="estrutura.jpg" alt="Estrutura metálica de cobertura" loading="lazy"><figcaption><b>Coberturas e estruturas</b><span>Toldos, mezaninos e escadas</span></figcaption></figure>
+  <figure class="v-digital"><img src="grade.jpg" alt="Grade de ferro trabalhada numa janela" loading="lazy"><figcaption><b>Grades e portas de segurança</b><span>Janelas, portas e muros</span></figcaption></figure>
+  <figure class="v-miolo"><img src="guarda-corpo.jpg" alt="Guarda-corpo metálico numa escada" loading="lazy"><figcaption><b>Guarda-corpos e corrimãos</b><span>Escadas, sacadas e mezaninos</span></figcaption></figure>
+  <figure class="v-copias"><img src="solda2.jpg" alt="Solda com faíscas numa peça de metal" loading="lazy"><figcaption><b>Consertos e solda</b><span>Portões, grades e estruturas</span></figcaption></figure>
+ </div>
+</div></section>
+
+<section id="area"><div class="wrap area">
+ <div>
+  <h2>Atendemos Jardim Rosana e os bairros vizinhos.</h2>
+  <p>Jardim Rosana, Campo Limpo, Capão Redondo, Vila Andrade, Jardim São Luís, Vila Sônia, Morumbi e Taboão da Serra.</p>
+  <p class="small">R. Cândida Bernaldo de Jesus, 213 - Jardim Rosana, São Paulo, SP</p>
+ </div>
+ <div class="map"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Serralheria%20Santos%2024%20Horas%20R.%20C%C3%A2ndida%20Bernaldo%20de%20Jesus%2C%20213%20-%20Jardim%20Rosana%2C%20S%C3%A3o%20Paulo%2C%20SP&output=embed" title="Mapa de Serralheria Santos 24 Horas"></iframe></div>
+</div></section>
+
+<section class="cinza"><div class="wrap faq">
+ <div class="faq-lado"><h2>Perguntas frequentes</h2><p>Não achou sua dúvida? Pergunte direto para o serralheiro.</p><a class="btn b2" href="https://wa.me/5511913176688?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20serralheria.">Perguntar no WhatsApp</a></div>
+ <div>
+  <details><summary>Quanto custa um portão?</summary><p>Depende do tamanho, do modelo e do material. Mande uma foto do vão com as medidas no WhatsApp e respondemos com o orçamento, sem compromisso.</p></details>
+  <details><summary>Ferro ou alumínio: qual escolher?</summary><p>O ferro é mais resistente e costuma sair mais em conta. O alumínio não enferruja e pede menos manutenção. Ajudamos a escolher conforme o local.</p></details>
+  <details><summary>Vocês vão até o local medir?</summary><p>Quando é preciso, combinamos a medição no local antes de fabricar, para a peça encaixar certinho.</p></details>
+  <details><summary>Fazem conserto e solda?</summary><p>Sim. Consertamos portões, grades e estruturas, inclusive solda e troca de peças. Mande uma foto do problema.</p></details>
+  <details><summary>Quais formas de pagamento?</summary><p>Pix, dinheiro e cartão. Confirme no contato.</p></details>
+ </div>
+</div></section>
+
+<div class="final">
+ <img src="solda.jpg" alt="Serralheiro soldando">
+ <div class="wrap" style="width:100%">
+  <div class="vidro">
+   <h2>Vamos fazer o seu orçamento?</h2>
+   <a class="big" href="tel:+5511913176688">(11) 91317-6688</a>
+   <div class="ctas"><a class="btn b1" href="tel:+5511913176688">Ligar agora</a><a class="btn b2" href="https://wa.me/5511913176688?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20serralheria.">Orçamento no WhatsApp</a></div>
+   <div class="linha"><span><i></i>Orçamento sem compromisso</span><span>Jardim Rosana e região</span></div>
+  </div>
+ </div>
+</div>
+</main>
+
+<footer><div class="wrap">
+ <div class="cols">
+  <div><b class="marca">Serralheria Santos 24 Horas</b><p>Serralheria em Jardim Rosana e região. Portões, grades, guarda-corpos e estruturas metálicas sob medida.</p></div>
+  <div><b>Contato</b><a href="tel:+5511913176688">(11) 91317-6688</a><a href="https://wa.me/5511913176688?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20serralheria.">WhatsApp</a><span>R. Cândida Bernaldo de Jesus, 213 - Jardim Rosana, São Paulo, SP</span></div>
+  <div><b>Serviços</b><a href="#servicos">Portões</a><a href="#servicos">Grades</a><a href="#servicos">Guarda-corpos</a><a href="#orcamento">Pedir orçamento</a></div>
+ </div>
+ <div class="fim"><span>© 2027 Serralheria Santos 24 Horas</span><span>São Paulo, SP</span></div>
+</div></footer>
+
+<div class="bar"><a class="btn b1" href="tel:+5511913176688">Ligar</a><a class="btn b2" href="https://wa.me/5511913176688?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20serralheria.">WhatsApp</a></div>
+<script>
+document.getElementById('orcf').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;
+var t='Olá! Quero um orçamento de '+f.sit.value+', em '+f.mat.value.toLowerCase()+'. Fica em '+f.bairro.value+'. Vou mandar uma foto do local.';
+window.location.href='https://wa.me/5511913176688?text='+encodeURIComponent(t);});
+</script>
+</body>
+</html>
