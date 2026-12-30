@@ -163,17 +163,29 @@ details p{color:var(--cinza);margin-top:var(--s2);max-width:640px}
 /* Chamada final sobre a foto */
 .final{position:relative;min-height:640px;display:flex;align-items:center;overflow:hidden;isolation:isolate;padding:var(--s8) 0}
 .final>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 40%;z-index:-1}
-.vidro{max-width:720px;padding:var(--s6);background:rgba(255,255,255,.74);backdrop-filter:blur(20px) saturate(1.2);-webkit-backdrop-filter:blur(20px) saturate(1.2);border:1px solid rgba(255,255,255,.8);border-radius:var(--r);color:var(--preto)}
+.vidro{width:fit-content;max-width:100%;padding:var(--s6);background:rgba(255,255,255,.74);backdrop-filter:blur(20px) saturate(1.2);-webkit-backdrop-filter:blur(20px) saturate(1.2);border:1px solid rgba(255,255,255,.8);border-radius:var(--r);color:var(--preto)}
 .vidro .big{white-space:nowrap;display:block;margin:var(--s2) 0 var(--s4)}
 
-footer{padding:var(--s4) 0 var(--s4);font-size:var(--f4);color:var(--cinza);background:var(--nevoa)}
-footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:wrap}
+.final::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.5),rgba(0,0,0,0) 75%)}
+.vidro .linha{display:flex;gap:var(--s3);flex-wrap:wrap;margin-top:var(--s4);padding-top:var(--s3);border-top:1px solid rgba(0,0,0,.14);font-size:var(--f4);font-weight:700}
+.vidro .linha i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#1f8a4c;margin-right:var(--s1)}
+footer{background:var(--preto);color:#b4bcc6;padding:var(--s8) 0 var(--s4)}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:var(--s6)}
+footer b{display:block;color:#f1f3f5;margin-bottom:var(--s2)}
+footer .marca{font-size:var(--f2);line-height:1.15;font-stretch:118%;font-weight:800;color:var(--placa)}
+footer a,footer .cols span{display:block;margin-bottom:var(--s1)}
+footer a:hover{color:#fff}
+footer p{max-width:400px}
+footer .fim{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:wrap;margin-top:var(--s6);padding-top:var(--s3);border-top:1px solid #2a2f36;font-size:var(--f4)}
 
 /* Barra fixa no celular */
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;grid-template-columns:1fr 1fr;gap:var(--s1);padding:var(--s1);background:rgba(244,245,247,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--linha)}
 .bar .btn{width:100%}
 
 @media(max-width:900px){
+ footer .cols{grid-template-columns:1fr;gap:var(--s4)}
+ .vidro .big{font-size:var(--f2)}
+ .final::before{background:rgba(0,0,0,.35)}
  .svc-top{grid-template-columns:1fr;gap:var(--s3);margin-bottom:var(--s6)}
  .vitrine{grid-template-columns:1fr 1fr;grid-template-rows:200px 240px 200px}
  .v-carro{grid-column:1/-1}.v-digital{grid-column:2;grid-row:2/4}
@@ -194,7 +206,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:
  section{padding:var(--s8) 0}
  .placa{padding:var(--s8) 0 var(--s6)}
  .vidro{padding:var(--s3)}
- .vidro .big{white-space:normal}
  .final{min-height:520px}
 }
 </style>
@@ -253,11 +264,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:
  <div class="wrap" style="width:100%"><div class="vidro">
   <h2>Precisa de nós?</h2>
   <a class="big" href="tel:+351968539733">+351 968 539 733</a>
-  <div class="ctas"><a class="btn b1" href="tel:+351968539733">Ligar agora</a></div>
+  <div class="ctas"><a class="btn b1" href="tel:+351968539733">Ligar agora</a><a class="btn b2" href="https://www.google.com/maps/search/?api=1&query=Chaves%20Santos%20Pousada%20Rua%20de%20Santos%20Pousada%20531%2C%204000-487%20Porto">Como chegar</a></div>
+  <div class="linha"><span>Rua de Santos Pousada 531, 4000-487 Porto</span></div>
  </div></div>
 </div>
 </main>
-<footer><div class="wrap"><span>© 2027 Chaves Santos Pousada</span><span>Rua de Santos Pousada 531, 4000-487 Porto</span></div></footer>
+<footer><div class="wrap">
+ <div class="cols">
+  <div><b class="marca">Chaves Santos Pousada</b><p>Cópias de chaves na hora, comandos de garagem, fechaduras e portas de segurança. Atendimento de quem conhece o ofício, em Bonfim, Porto.</p></div>
+  <div><b>Contacto</b><a href="tel:+351968539733">+351 968 539 733</a><span>Rua de Santos Pousada 531, 4000-487 Porto</span><a href="https://www.google.com/maps/search/?api=1&query=Chaves%20Santos%20Pousada%20Rua%20de%20Santos%20Pousada%20531%2C%204000-487%20Porto">Ver no mapa</a></div>
+  <div><b>Serviços</b><a href="#servicos">Cópias de chaves</a><a href="#servicos">Fechaduras e cilindros</a><a href="#servicos">Chaves de automóvel</a><a href="#servicos">Fechaduras digitais</a></div>
+ </div>
+ <div class="fim"><span>© 2027 Chaves Santos Pousada</span><span>Porto, Portugal</span></div>
+</div></footer>
 <div class="bar"><a class="btn b1" href="tel:+351968539733">Ligar</a><a class="btn b2" href="https://www.google.com/maps/search/?api=1&query=Chaves%20Santos%20Pousada%20Rua%20de%20Santos%20Pousada%20531%2C%204000-487%20Porto">Mapa</a></div>
 </body>
 </html>
