@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PJM Plumbing &amp; Gas, Sheffield</title><meta name="description" content="Boilers, central heating, bathrooms and air conditioning for homes and businesses across Sheffield, with work further afield across the UK."><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* Tokens. Grade de 8 px; quatro tamanhos de fonte. */
+:root{
+ --f1:72px;--f2:28px;--f3:16px;--f4:13px;
+ --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:40px;--s6:48px;--s8:64px;--s10:80px;--s12:96px;
+ --placa:#f2c230;   /* amarelo de placa de chaveiro */
+ --latao:#6f5300;   /* latão escuro, texto de destaque sobre prata */
+ --azul:#1e4c8f;    /* azul de uniforme */
+ --preto:#000;
+ --grafite:#23272d; /* texto */
+ --cinza:#4b535d;   /* texto secundário */
+ --prata:#e3e6ea;
+ --nevoa:#f4f5f7;
+ --linha:rgba(35,39,45,.16);
+ --r:4px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Archivo,system-ui,sans-serif;font-size:var(--f3);line-height:1.5;color:var(--grafite);background:var(--nevoa);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--azul);outline-offset:3px;border-radius:var(--r)}
+.wrap{max-width:1152px;margin:0 auto;padding:0 var(--s3)}
+h1,h2,.big{font-stretch:118%;font-weight:800;letter-spacing:-.02em}
+h1{font-size:var(--f1);line-height:1}
+h2{font-size:var(--f2);line-height:1.15}
+.big{font-size:var(--f1);line-height:1}
+.small{font-size:var(--f4)}
+.demo{font-size:var(--f4);text-align:center;padding:var(--s1) var(--s2);background:var(--prata);color:var(--cinza)}
+
+/* Cabeçalho de vidro */
+header{position:sticky;top:0;z-index:20;background:rgba(244,245,247,.8);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:var(--s8);gap:var(--s2)}
+.brand{font-weight:800;font-stretch:118%}
+.hcall{display:flex;align-items:center;gap:var(--s2);font-weight:700}
+.hcall .btn{height:var(--s5)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;height:var(--s6);padding:0 var(--s3);border-radius:var(--r);font-weight:700}
+.b1{background:var(--placa);color:var(--preto)}
+.b1:hover{background:#ffd24a}
+.b2{border:2px solid var(--azul);color:var(--azul)}
+.b2:hover{background:var(--azul);color:#fff}
+
+/* Topo: promessa à esquerda, foto à direita */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;height:min(calc(100vh - 96px),760px);min-height:600px}
+.hero .txt{display:flex;flex-direction:column;justify-content:space-between;gap:var(--s4);padding:var(--s4) var(--s8) var(--s4) max(var(--s3),calc((100vw - 1152px)/2 + var(--s3)))}
+.status{display:flex;align-items:center;gap:var(--s1);font-weight:700;font-size:var(--f4)}
+.status i{width:8px;height:8px;border-radius:50%;background:#1f8a4c;display:block}
+.fatos{display:grid;grid-template-columns:repeat(3,auto);gap:var(--s4);justify-content:start;border-top:1px solid var(--linha);padding-top:var(--s3)}
+.fatos b{display:block;font-size:var(--f2);font-stretch:118%;font-weight:800;line-height:1.15}
+.fatos span{font-size:var(--f4);color:var(--cinza)}
+.hero p{margin:var(--s3) 0 var(--s4);color:var(--cinza);max-width:480px}
+.ctas{display:flex;gap:var(--s2);flex-wrap:wrap}
+.hero .foto{position:relative;overflow:hidden;background:var(--prata)}
+.hero .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 45%}
+.tag{position:absolute;left:var(--s3);bottom:var(--s3);padding:var(--s2) var(--s3);background:rgba(255,255,255,.72);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);border:1px solid rgba(255,255,255,.8);border-radius:var(--r);color:var(--preto)}
+.tag b{font-size:var(--f2);font-stretch:118%;font-weight:800;margin-right:var(--s1)}
+.hero .meio>*{animation:sobe .7s cubic-bezier(.2,.7,.2,1) both}
+.hero .meio>*:nth-child(2){animation-delay:.08s}.hero .meio>*:nth-child(3){animation-delay:.16s}
+@keyframes sobe{from{opacity:0;transform:translateY(16px)}}
+@media (prefers-reduced-motion:reduce){.hero .meio>*{animation:none}html{scroll-behavior:auto}}
+
+/* Faixa amarela com o recorte de uma chave na borda */
+.placa{position:relative;background:var(--placa);color:var(--preto);padding:var(--s10) 0 var(--s8)}
+.placa svg.dentes{position:absolute;left:0;right:0;top:-23px;width:100%;height:24px;display:block}
+.placa .wrap{display:grid;grid-template-columns:auto 1fr 1fr;gap:var(--s8);align-items:start}
+.nota .big{font-size:var(--f1)}
+.nota p{font-weight:700}
+.destaque h2{font-weight:700;font-stretch:100%;letter-spacing:0}
+.quem{margin-top:var(--s2);font-size:var(--f4);font-weight:700}
+.outras>div{padding:var(--s2) 0;border-top:1px solid rgba(0,0,0,.22)}
+.outras>div:last-child{border-bottom:1px solid rgba(0,0,0,.22)}
+.outras .quem{margin-top:var(--s1)}
+
+section{padding:var(--s12) 0}
+/* Orçamento: seção preta, a parte interativa da página */
+.orc{background:var(--preto);color:#f1f3f5}
+.orc-in{display:grid;grid-template-columns:1fr 1.3fr;gap:var(--s8);align-items:start}
+.orc p{color:#b4bcc6;margin-top:var(--s2);max-width:400px}
+.orc .prefere{margin-top:var(--s6);color:#f1f3f5;font-weight:700}
+.prefere a{display:block;font-size:var(--f2);font-stretch:118%;font-weight:800;color:var(--placa);margin-top:var(--s1)}
+.orc-form{display:grid;gap:var(--s3)}
+fieldset{border:0}
+legend,.campo>span{font-weight:700;margin-bottom:var(--s2);display:block}
+.chips{display:flex;flex-wrap:wrap;gap:var(--s1)}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-flex;align-items:center;min-height:var(--s5);padding:var(--s1) var(--s2);border:1px solid #4b535d;border-radius:var(--r);cursor:pointer;color:#e3e6ea}
+.chips span:hover{border-color:#b4bcc6}
+.chips input:checked+span{background:var(--placa);border-color:var(--placa);color:var(--preto);font-weight:700}
+.chips input:focus-visible+span{outline:3px solid #7fa8e6;outline-offset:2px}
+.campo select{width:100%;height:var(--s6);padding:0 var(--s2);background:#1a1d21;color:#f1f3f5;border:1px solid #4b535d;border-radius:var(--r);font:inherit}
+.orc .btn{justify-self:start;border:0;cursor:pointer;font:inherit;font-weight:700}
+
+/* Três passos */
+.passos h2{margin-bottom:var(--s6);max-width:640px}
+.passos ol{list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4)}
+.passos li{counter-increment:p;position:relative;padding-top:var(--s10)}
+.passos li::before{content:counter(p);position:absolute;top:0;left:0;font-size:var(--f1);line-height:1;font-weight:800;font-stretch:118%;color:var(--placa);-webkit-text-stroke:2px var(--preto)}
+.passos b{display:block;font-size:var(--f2);font-stretch:118%;font-weight:800;line-height:1.15;margin:var(--s2) 0 var(--s1)}
+.passos p{color:var(--cinza)}
+
+.cinza{background:var(--prata)}
+
+/* As três dúvidas de quem está trancado */
+.duvidas h2{max-width:640px;margin-bottom:var(--s6)}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4)}
+.tres div{border-top:3px solid var(--azul);padding-top:var(--s3)}
+.tres b{display:block;font-size:var(--f2);font-stretch:118%;font-weight:800;line-height:1.15;margin-bottom:var(--s1)}
+.tres p{color:var(--cinza)}
+
+/* Serviços */
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8);align-items:start}
+.svc .big{margin-bottom:var(--s3)}
+.svc p{color:var(--cinza);max-width:440px;margin-bottom:var(--s4)}
+.lista h2{margin-bottom:var(--s2)}
+.lista div{display:flex;justify-content:space-between;gap:var(--s2);padding:var(--s2) 0;border-bottom:1px solid var(--linha)}
+.lista div:first-of-type{border-top:1px solid var(--linha)}
+.lista b{font-weight:700}.lista span{color:var(--cinza);text-align:right}
+
+
+/* Serviços: destaque em texto + vitrine de fotos assimétrica */
+.svc-top{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8);align-items:end;margin-bottom:var(--s8)}
+.svc-top p{color:var(--cinza);margin-bottom:var(--s3);max-width:480px}
+.svc-h{margin-bottom:var(--s3)}
+.vitrine{display:grid;grid-template-columns:1fr 1fr .9fr;grid-template-rows:320px 280px;gap:var(--s2)}
+.vitrine figure{position:relative;overflow:hidden;border-radius:var(--r);background:var(--prata)}
+.vitrine img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.vitrine figure:hover img{transform:scale(1.03)}
+.v-carro{grid-column:1/3}.v-digital{grid-column:3;grid-row:1/3}
+.vitrine figcaption{position:absolute;left:var(--s2);bottom:var(--s2);right:var(--s2);max-width:max-content;padding:var(--s1) var(--s2);background:rgba(255,255,255,.78);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);border:1px solid rgba(255,255,255,.85);border-radius:var(--r);color:var(--preto)}
+.vitrine b{display:block}.vitrine span{font-size:var(--f4);color:var(--grafite)}
+.v-digital img{object-position:70% 50%}
+@media (prefers-reduced-motion:reduce){.vitrine img{transition:none}}
+
+/* Área */
+.area{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8);align-items:center}
+.area p{color:var(--cinza);margin-top:var(--s3)}
+.map{aspect-ratio:4/3;border:1px solid var(--linha);border-radius:var(--r);overflow:hidden;background:var(--prata)}
+.map iframe{width:100%;height:100%;border:0}
+
+/* Perguntas */
+.faq{display:grid;grid-template-columns:1fr 2fr;gap:var(--s8);align-items:start}
+.faq-lado{position:sticky;top:var(--s12)}
+.faq-lado p{color:var(--cinza);margin:var(--s2) 0 var(--s3)}
+details{border-bottom:1px solid var(--linha);padding:var(--s3) 0}
+details:first-of-type{border-top:1px solid var(--linha)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:var(--s2)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--azul);font-weight:800}
+details[open] summary::after{content:"−"}
+details p{color:var(--cinza);margin-top:var(--s2);max-width:640px}
+
+/* Chamada final sobre a foto */
+.final{position:relative;min-height:640px;display:flex;align-items:center;overflow:hidden;isolation:isolate;padding:var(--s8) 0}
+.final>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 40%;z-index:-1}
+.vidro{width:fit-content;max-width:100%;padding:var(--s6);background:rgba(255,255,255,.74);backdrop-filter:blur(20px) saturate(1.2);-webkit-backdrop-filter:blur(20px) saturate(1.2);border:1px solid rgba(255,255,255,.8);border-radius:var(--r);color:var(--preto)}
+.vidro .big{white-space:nowrap;display:block;margin:var(--s2) 0 var(--s4)}
+
+.final::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.5),rgba(0,0,0,0) 75%)}
+.vidro .linha{display:flex;gap:var(--s3);flex-wrap:wrap;margin-top:var(--s4);padding-top:var(--s3);border-top:1px solid rgba(0,0,0,.14);font-size:var(--f4);font-weight:700}
+.vidro .linha i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#1f8a4c;margin-right:var(--s1)}
+footer{background:var(--preto);color:#b4bcc6;padding:var(--s8) 0 var(--s4)}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:var(--s6)}
+footer b{display:block;color:#f1f3f5;margin-bottom:var(--s2)}
+footer .marca{font-size:var(--f2);line-height:1.15;font-stretch:118%;font-weight:800;color:var(--placa)}
+footer a,footer .cols span{display:block;margin-bottom:var(--s1)}
+footer a:hover{color:#fff}
+footer p{max-width:400px}
+footer .fim{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:wrap;margin-top:var(--s6);padding-top:var(--s3);border-top:1px solid #2a2f36;font-size:var(--f4)}
+
+/* Barra fixa no celular */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;grid-template-columns:1fr 1fr;gap:var(--s1);padding:var(--s1);background:rgba(244,245,247,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--linha)}
+.bar .btn{width:100%}
+
+@media(max-width:900px){
+ footer .cols{grid-template-columns:1fr;gap:var(--s4)}
+ .vidro .big{font-size:var(--f2)}
+ .final::before{background:rgba(0,0,0,.35)}
+ .svc-top{grid-template-columns:1fr;gap:var(--s3);margin-bottom:var(--s6)}
+ .vitrine{grid-template-columns:1fr 1fr;grid-template-rows:200px 240px 200px}
+ .v-carro{grid-column:1/-1}.v-digital{grid-column:2;grid-row:2/4}
+ .orc-in,.passos ol{grid-template-columns:1fr;gap:var(--s4)}
+ .faq-lado{position:static}
+ :root{--f1:48px}
+ body{padding-bottom:var(--s8)}
+ .bar{display:grid}
+ .hcall .btn{display:none}
+ .hero{grid-template-columns:1fr;height:auto;min-height:0}
+ .hcall>a:first-child{display:none}
+ .tag{left:var(--s2);bottom:var(--s2);padding:var(--s1) var(--s2)}
+ .hero .foto{order:-1;height:40svh}
+ .hero .txt{padding:var(--s3) var(--s3) var(--s6)}
+ .fatos{grid-template-columns:1fr 1fr;gap:var(--s3)}
+ .fatos div:last-child{grid-column:1/-1}
+ .placa .wrap,.tres,.svc,.area,.faq{grid-template-columns:1fr;gap:var(--s4)}
+ section{padding:var(--s8) 0}
+ .placa{padding:var(--s8) 0 var(--s6)}
+ .vidro{padding:var(--s3)}
+ .final{min-height:520px}
+}
+</style>
+<style>.svc-top .big{font-size:var(--f1)} .hero .txt>.meio>p{max-width:520px}
+.lista{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:1fr 1fr;column-gap:48px} .lista li{border-top:1px solid #c9ced6;padding:24px 0} .lista b{font-size:28px;line-height:1.15;display:block} .lista p{margin:8px 0 0}
+@media(max-width:800px){.lista{grid-template-columns:1fr} .lista b{font-size:16px} .hero .foto,.hero .foto img{height:auto!important;min-height:0!important;aspect-ratio:4/3;object-fit:cover}}</style>
+</head><body>
+<div class="demo">Website concept for PJM Plumbing &amp; Gas. Reviews from the public Google profile.</div>
+<header><div class="wrap"><a class="brand" href="#">PJM Plumbing &amp; Gas</a><div class="hcall"><a href="tel:+447814385292">07814 385292</a><a class="btn b1" href="tel:+447814385292">Call</a></div></div></header>
+<main>
+<div class="hero"><div class="txt">
+ <div class="status"><i></i>Sheffield, 30 Smithy Brook Rd</div>
+ <div class="meio"><h1>Plumbing, gas and air con in Sheffield.</h1><p>Boilers, central heating, bathrooms and air conditioning for homes and businesses across Sheffield, with work further afield across the UK.</p>
+ <div class="ctas"><a class="btn b1" href="tel:+447814385292">Call now</a><a class="btn b2" href="mailto:Enquiries@sheffield-plumber.co.uk?subject=Quote%20request">Email for a quote</a></div></div>
+ <div class="fatos"><div><b>5.0</b><span>on Google, 61 reviews</span></div><div><b>Homes and businesses</b><span>residential and commercial work</span></div><div><b>Air conditioning</b><span>supplied and fitted</span></div></div>
+</div><div class="foto"><img src="hero.jpg" alt="A bathroom fitted by PJM Plumbing &amp; Gas" style="object-position:50% 55%"></div></div>
+<section class="placa" aria-label="Google"><svg class="dentes" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true"><path fill="#f2c230" d="M0 24V14h120l12-12h28l10 10h40l14-14h22l12 12h80l10-8h30l16 14h70l12-12h26l14 10h120l12-12h20l10 10h60l14-12h28l12 12h90l10-10h34l14 12h100l12-10h22l12 8H1200V24z"/></svg><div class="wrap">
+ <div class="nota"><div class="big">5.0</div><p>out of 5 on Google</p><p class="small">61 reviews</p></div>
+ <div class="destaque"><h2>“Phil has installed boilers into my previous house, my daughters house and a large central heating system, including 3 boilers into our new home.”</h2><div class="quem">Ann Cullis, 5 years ago</div></div>
+ <div class="outras"><div><p>“Phil did our main bathroom as well as en-suite. Excellent communication throughout, nothing was too much trouble. Extremely happy with the result.”</p><div class="quem">Rachael Bolton, 2 years ago</div></div><div><p>“Just had Phil out to fit our aircon units. Very polite, hardworking and professional. Units look great and such a clean and tidy job.”</p><div class="quem">Vickie O Connor, 3 months ago</div></div></div></div></section>
+<section class="passos cinza"><div class="wrap"><h2>How it works</h2><ol><li><b>Call us</b><p>Tell us what is wrong and where.</p></li><li><b>We come out</b><p>We look at the job and agree the price first.</p></li><li><b>Sorted</b><p>We do the work and leave the place tidy.</p></li></ol></div></section>
+<section id="servicos"><div class="wrap">
+ <div class="svc-top"><div class="big">Bathrooms</div><div><p>Main bathroom or en-suite: we plan it with you, answer every question and leave it spotless.</p><a class="btn b1" href="tel:+447814385292">Call now</a></div></div>
+ <h2 class="svc-h">What we do</h2><ul class="lista"><li><b>Boilers</b><p>New boilers fitted, from a single house to multi-boiler systems.</p></li><li><b>Central heating</b><p>Full systems designed and installed.</p></li><li><b>Bathrooms</b><p>Main bathrooms and en-suites, start to finish.</p></li><li><b>Air conditioning</b><p>Units fitted cleanly and tidily, homes and offices.</p></li></ul></div></section>
+<section class="cinza" id="area"><div class="wrap area">
+ <div><h2>Find us</h2><p>30 Smithy Brook Rd, Renishaw, Sheffield S21 3JS</p><p class="small">Call before you visit: 07814 385292</p></div>
+ <div class="map"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=PJM%20Plumbing%20%26%20Gas%20Ltd%2030%20Smithy%20Brook%20Rd%2C%20Renishaw%2C%20Sheffield%20S21%203JS&output=embed" title="PJM Plumbing &amp; Gas"></iframe></div></div></section>
+<div class="final"><img src="final.jpg" alt="A shower room fitted by PJM Plumbing &amp; Gas">
+ <div class="wrap" style="width:100%"><div class="vidro"><h2>Need a hand?</h2><a class="big" href="tel:+447814385292">07814 385292</a>
+ <div class="ctas"><a class="btn b1" href="tel:+447814385292">Call now</a><a class="btn b2" href="mailto:Enquiries@sheffield-plumber.co.uk?subject=Quote%20request">Send an email</a></div>
+ <div class="linha"><span>30 Smithy Brook Rd, Renishaw, Sheffield S21 3JS</span></div></div></div></div>
+</main>
+<footer><div class="wrap"><div class="cols">
+ <div><b class="marca">PJM Plumbing &amp; Gas</b><p>PJM Plumbing &amp; Gas Ltd, plumbing, heating, gas and air conditioning. Based in Sheffield, homes and businesses.</p></div>
+ <div><b>Contact</b><a href="tel:+447814385292">07814 385292</a><a href="mailto:Enquiries@sheffield-plumber.co.uk">Enquiries@sheffield-plumber.co.uk</a><span>30 Smithy Brook Rd, Renishaw, Sheffield S21 3JS</span></div>
+ <div><b>Services</b><a href="#servicos">Boilers</a><a href="#servicos">Central heating</a><a href="#servicos">Bathrooms</a><a href="#servicos">Air conditioning</a></div></div>
+ <div class="fim"><span>© 2027 PJM Plumbing &amp; Gas</span><span>Sheffield, England</span></div></div></footer>
+<div class="bar"><a class="btn b1" href="tel:+447814385292">Call</a><a class="btn b2" href="https://www.google.com/maps/search/?api=1&query=PJM%20Plumbing%20%26%20Gas%20Ltd%2030%20Smithy%20Brook%20Rd%2C%20Renishaw%2C%20Sheffield%20S21%203JS">Map</a></div>
+</body></html>
