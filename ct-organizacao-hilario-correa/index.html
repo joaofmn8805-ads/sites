@@ -14,10 +14,10 @@ a{color:inherit}.w{max-width:1040px;margin:0 auto;padding:0 24px}
 .hero{position:relative;min-height:min(88vh,720px);display:flex;align-items:flex-end;background:#222 url(hero.jpg) center/cover}
 .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.55),rgba(0,0,0,0) 55%)}
 .nav{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:16px 24px;z-index:2}
-.nav b{font-size:var(--t3);color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.nav b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:62%;font-size:var(--t3);color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.6)}
 .nav a.b{font-size:var(--t4);font-weight:600;text-decoration:none;background:var(--pn);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--fg);padding:8px 16px;border-radius:8px}
-.glass{position:relative;z-index:1;margin:0 0 32px;max-width:640px;background:var(--pn);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);padding:32px;border-radius:16px;border:1px solid rgba(255,255,255,.18)}
-h1{font-size:var(--t1);line-height:1.04;letter-spacing:-.025em;font-weight:800;margin-bottom:16px;text-wrap:balance}
+.glass{box-sizing:border-box;position:relative;z-index:1;margin:0 0 32px;max-width:640px;background:var(--pn);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);padding:32px;border-radius:16px;border:1px solid rgba(255,255,255,.18)}
+h1{font-size:clamp(32px,9vw,var(--t1));overflow-wrap:anywhere;hyphens:auto;line-height:1.04;letter-spacing:-.025em;font-weight:800;margin-bottom:16px;text-wrap:balance}
 .glass p{font-size:var(--t3);color:var(--fg);margin-bottom:24px}
 .cta{display:flex;flex-wrap:wrap;gap:8px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:8px;font-weight:700;font-size:var(--t3);text-decoration:none;background:var(--a);color:var(--on);border:2px solid var(--a)}
@@ -38,7 +38,7 @@ h2{font-size:var(--t2);line-height:32px;font-weight:700;letter-spacing:-.01em;ma
 footer{font-size:var(--t4);line-height:24px;color:var(--mut);padding:24px 0 96px}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .wa{position:fixed;right:16px;bottom:16px;z-index:5;width:56px;height:56px;border-radius:50%;background:#128c4a;display:grid;place-items:center;box-shadow:0 4px 16px rgba(0,0,0,.35)}
 .wa svg{width:32px;height:32px;fill:#fff}
-@media(max-width:640px){.srv{grid-template-columns:1fr;gap:32px}.glass{margin:0 16px 16px;padding:24px;max-width:none}.hero{min-height:88vh}.q{line-height:32px}section{padding:48px 0}.btn{flex:1 1 100%}.w{padding:0 16px}.nav{padding:8px 16px}}
+@media(max-width:640px){.srv{grid-template-columns:1fr;gap:32px}.glass{margin:0 0 16px;padding:24px;max-width:100%}.hero{min-height:88vh}.q{line-height:32px}section{padding:48px 0}.btn{flex:1 1 100%}.w{padding:0 16px}.nav{padding:8px 16px}}
 @media(prefers-reduced-motion:no-preference){.glass{animation:u .5s ease-out}@keyframes u{from{opacity:0;transform:translateY(8px)}}}
 </style></head><body>
 <div class="demo">Site de demonstração criado para Organização Hilário Corrêa</div>
